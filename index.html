@@ -20,7 +20,7 @@ a{color:var(--brand2)}
 nav{position:sticky;top:0;z-index:10;backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);background:var(--navbg);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
-.logo .mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff;font-size:13px;background:linear-gradient(135deg,var(--primary),var(--accent))}
+.logo .mark{min-width:32px;height:32px;padding:0 8px;border-radius:9px;display:grid;place-items:center;color:#fff;font-size:13px;font-weight:800;letter-spacing:.04em;background:linear-gradient(135deg,var(--primary),var(--accent))}
 .navlinks{display:flex;align-items:center;gap:6px}
 .navlinks a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 10px;border-radius:8px}
 .navlinks a:hover{color:var(--ink);background:var(--chip)}
@@ -101,7 +101,7 @@ footer b{color:var(--ink)}
 
 <nav>
   <div class="wrap">
-    <a class="logo" href="#top"><span class="mark">CCA</span>CCA-F Prep Kit</a>
+    <a class="logo" href="#top"><span class="mark">CCAF</span>CCA-F Prep Kit</a>
     <div class="navlinks">
       <a class="hide-sm" href="#path">Study path</a>
       <a class="hide-sm" href="#mocks">Mock exams</a>
