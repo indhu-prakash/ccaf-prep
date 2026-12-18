@@ -5,66 +5,224 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CCA-F Prep Kit by Indhu Prakash K V: Claude Certified Architect – Foundations</title>
 <meta name="author" content="Indhu Prakash K V">
+<meta name="description" content="Free, open-source study kit for the Claude Certified Architect – Foundations (CCA-F) exam: study guides and six timed 60-question mock exams. Original questions, no dumps.">
+<script>(function(){var r=document.documentElement,t=null,q=null;try{q=new URLSearchParams(location.search).get("theme")}catch(e){}if(q==="light"||q==="dark"){t=q;try{localStorage.setItem("ccaf-theme",q)}catch(e){}}else{try{t=localStorage.getItem("ccaf-theme")}catch(e){}}if(t==="light"||t==="dark")r.setAttribute("data-theme-set","1");else t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";r.setAttribute("data-theme",t)})();</script>
 <style>
-:root{--bg:#f6f8fc;--card:#fff;--line:#dde3ee;--brand:#2b4c8c;--muted:#5b6475}
+:root{color-scheme:light;--bg:#f5f7fc;--bg2:#e6ecfa;--card:#fff;--ink:#1a2232;--muted:#5d6980;--line:#e0e5ef;--brand:#1f3864;--brand2:#2f5597;--accent:#d97757;--primary:#1f3864;--primary2:#2f5597;--chip:#eef2fa;--navbg:rgba(245,247,252,.85);--ok:#1a7f37;--okbg:#e6f4ea;--mid:#9a6700;--midbg:#fff6dc;--bad:#b42318;--badbg:#fdecea;--note:#fff7e6;--noteline:#f0d9a8;--shadow:0 1px 2px rgba(16,24,40,.05),0 8px 24px rgba(16,24,40,.07);--glow:rgba(47,85,151,.18);--glow2:rgba(217,119,87,.16)}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0c111c;--bg2:#17213a;--card:#141c2d;--ink:#e7ebf4;--muted:#9aa6bd;--line:#26314a;--brand:#a9c4ff;--brand2:#7aa2f7;--accent:#e8916f;--primary:#3d6fd9;--primary2:#5583e6;--chip:#1f2a45;--navbg:rgba(12,17,28,.85);--ok:#4ac26b;--okbg:#13301f;--mid:#e3b341;--midbg:#33290f;--bad:#ff7b72;--badbg:#3a1618;--note:#2a2312;--noteline:#5a4618;--shadow:0 1px 2px rgba(0,0,0,.35),0 10px 28px rgba(0,0,0,.3);--glow:rgba(122,162,247,.22);--glow2:rgba(232,145,111,.14)}
 *{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:#1d2330;line-height:1.55}
-main{max-width:860px;margin:0 auto;padding:32px 20px 60px}
-h1{margin:0 0 6px;color:var(--brand)}
-.muted{color:var(--muted)}
-.note{background:#fff7e6;border:1px solid #f0d9a8;border-radius:10px;padding:12px 14px;margin:18px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
-a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;color:inherit}
-a.card:hover{border-color:var(--brand)}
-a.card b{color:var(--brand);font-size:17px}
-ul{padding-left:20px}
-.byline{margin:0 0 10px;font-weight:600;color:#1d2330}
-.byline a{color:var(--brand)}
-footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:14px}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;transition:background-color .2s,color .2s}
+a{color:var(--brand2)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+:focus-visible{outline:2px solid var(--brand2);outline-offset:2px}
+/* nav */
+nav{position:sticky;top:0;z-index:10;backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);background:var(--navbg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.logo .mark{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;color:#fff;font-size:13px;background:linear-gradient(135deg,var(--primary),var(--accent))}
+.navlinks{display:flex;align-items:center;gap:6px}
+.navlinks a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 10px;border-radius:8px}
+.navlinks a:hover{color:var(--ink);background:var(--chip)}
+.iconbtn{font:inherit;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.iconbtn:hover{border-color:var(--brand2)}
+/* hero */
+.hero{padding:72px 0 56px;text-align:center;background:radial-gradient(800px 360px at 15% -10%,var(--glow),transparent 70%),radial-gradient(700px 320px at 90% 0%,var(--glow2),transparent 70%),linear-gradient(180deg,var(--bg2),var(--bg))}
+.badges{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
+.badge{font-size:12px;font-weight:600;padding:4px 11px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--muted)}
+.hero h1{font-size:clamp(34px,5.5vw,56px);line-height:1.08;margin:0 0 14px;letter-spacing:-.025em}
+.hero h1 .grad{background:linear-gradient(90deg,var(--brand2),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:clamp(16px,2vw,19px);color:var(--muted);max-width:680px;margin:0 auto 10px}
+.byline{font-size:15px;color:var(--muted);margin:0 0 28px}
+.byline a{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:2px solid var(--accent)}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink);transition:transform .12s,box-shadow .12s,border-color .12s}
+.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow);border-color:var(--brand2)}
+.btn.primary{background:var(--primary);border-color:var(--primary);color:#fff}
+.btn.primary:hover{background:var(--primary2)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:760px;margin:44px auto 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 10px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:26px;color:var(--brand);letter-spacing:-.02em}
+.stat span{font-size:13px;color:var(--muted)}
+/* sections */
+section{padding:56px 0 8px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+h2{font-size:clamp(24px,3vw,30px);margin:0 0 8px;letter-spacing:-.015em}
+.sub{color:var(--muted);margin:0 0 24px;max-width:700px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-weight:800;font-size:14px;color:#fff;background:linear-gradient(135deg,var(--primary),var(--brand2));margin-bottom:10px}
+.step b{display:block;margin-bottom:2px}
+.step span{font-size:13px;color:var(--muted)}
+/* mock cards */
+.level{display:flex;align-items:center;gap:10px;margin:26px 0 12px;font-weight:700;flex-wrap:wrap}
+.level .pill{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--chip);color:var(--brand)}
+.level small{font-weight:400;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+a.mock{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 18px 16px;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+a.mock::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--bar)}
+a.mock:hover{transform:translateY(-3px);border-color:var(--brand2)}
+a.mock .head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+a.mock .title{font-size:19px;font-weight:800;color:var(--brand)}
+a.mock .desc{font-size:14px;color:var(--muted);flex:1}
+a.mock .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+a.mock .meta span{font-size:12px;padding:2px 8px;border-radius:6px;background:var(--chip);color:var(--muted)}
+a.mock .go{font-size:14px;font-weight:700;color:var(--brand2);margin-top:4px}
+.score{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+.score.ok{background:var(--okbg);color:var(--ok)}.score.mid{background:var(--midbg);color:var(--mid)}.score.bad{background:var(--badbg);color:var(--bad)}
+.foundation{--bar:linear-gradient(90deg,#3fa56b,#7cc48f)}
+.standard{--bar:linear-gradient(90deg,#2f5597,#8a7cf0)}
+.final{--bar:linear-gradient(90deg,#d97757,#e0b04a)}
+.callout{display:flex;gap:12px;align-items:flex-start;background:var(--note);border:1px solid var(--noteline);border-radius:14px;padding:14px 16px;margin:22px 0 0}
+.callout .ico{font-size:20px;line-height:1.3}
+/* guides */
+.guides{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+a.guide{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+a.guide:hover{transform:translateY(-2px);border-color:var(--brand2)}
+a.guide .ico{font-size:22px}
+a.guide b{display:block;margin:6px 0 2px;color:var(--ink)}
+a.guide span{font-size:13px;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--ink);font-size:14px}
+.links a:hover{border-color:var(--brand2)}
+/* footer */
+footer{margin-top:64px;border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer b{color:var(--ink)}
+.disclaimer{font-size:13px;max-width:560px}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.navlinks a.hide-sm{display:none}}
+@media (max-width:480px){.steps{grid-template-columns:1fr}.hero{padding-top:48px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mark">CCA</span>CCA-F Prep Kit</a>
+    <div class="navlinks">
+      <a class="hide-sm" href="#path">Study path</a>
+      <a class="hide-sm" href="#mocks">Mock exams</a>
+      <a class="hide-sm" href="#guides">Guides</a>
+      <a href="https://github.com/indhu-prakash/ccaf-prep">GitHub</a>
+      <button type="button" class="iconbtn" id="themeToggle" aria-label="Toggle dark mode"></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="badges">
+      <span class="badge">Free &amp; open source</span>
+      <span class="badge">100% original questions</span>
+      <span class="badge">Unofficial · not affiliated with Anthropic</span>
+    </div>
+    <h1>Pass the <span class="grad">Claude Certified Architect</span><br>Foundations exam</h1>
+    <p class="lead">Study guides, a one-day revision plan and six timed 60-question mock exams that run right in your browser. No sign-up, nothing uploaded.</p>
+    <p class="byline">Created by <a href="https://github.com/indhu-prakash">Indhu Prakash K V</a></p>
+    <div class="cta">
+      <a class="btn primary" href="mocks/CCAF_Mock_Test_1.html">Start with Mock 1 →</a>
+      <a class="btn" href="#path">See the study path</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>6</b><span>mock exams</span></div>
+      <div class="stat"><b>360</b><span>practice questions</span></div>
+      <div class="stat"><b>5</b><span>exam domains</span></div>
+      <div class="stat"><b>0</b><span>exam dumps</span></div>
+    </div>
+  </div>
+</header>
+
 <main>
-  <h1>CCA-F Prep Kit</h1>
-  <p class="byline">by <a href="https://github.com/indhu-prakash">Indhu Prakash K V</a></p>
-  <p class="muted">Free, community study material for the Claude Certified Architect – Foundations exam.</p>
+  <section id="path">
+    <div class="wrap">
+      <p class="eyebrow">Study path</p>
+      <h2>Five steps from zero to exam-ready</h2>
+      <p class="sub">Follow them in order. Keep the Quick Guide open while you revise and take the mocks.</p>
+      <div class="steps">
+        <div class="step"><b>Prerequisites</b><span>LLMs, APIs, tools, agents, MCP. About 2 hours.</span></div>
+        <div class="step"><b>Quick Guide</b><span>All 5 domains in depth. 1–2 days.</span></div>
+        <div class="step"><b>1-Day Prep</b><span>Must-knows, traps and scenario cards.</span></div>
+        <div class="step"><b>Mock exams</b><span>Mocks 1–5, then the Final Mock.</span></div>
+        <div class="step"><b>Book the exam</b><span>When you score 80%+ on every mock.</span></div>
+      </div>
+    </div>
+  </section>
 
-  <div class="note"><b>Unofficial.</b> Not affiliated with or endorsed by Anthropic. No real exam questions and no dumps. Every question is original.</div>
+  <section id="mocks">
+    <div class="wrap">
+      <p class="eyebrow">Mock exams</p>
+      <h2>60 questions each, timed like the real exam</h2>
+      <p class="sub">Exam mode gives you a 120-minute timer and no feedback until you submit. Practice mode explains every answer as you go. Your last score shows on each card.</p>
 
-  <h2>Mock exams (60 questions each)</h2>
-  <h3>Foundation: check your understanding</h3>
-  <div class="grid">
-    <a class="card" href="mocks/CCAF_Mock_Test_1.html"><b>Mock 1</b><br><span class="muted">Practice or exam mode. Start here.</span></a>
-    <a class="card" href="mocks/CCAF_Mock_Test_2.html"><b>Mock 2</b><br><span class="muted">Practice or exam mode. Take it after reviewing Mock 1.</span></a>
-  </div>
-  <h3>Exam standard</h3>
-  <div class="grid">
-    <a class="card" href="mocks/CCAF_Mock_Test_3.html"><b>Mock 3</b><br><span class="muted">After 80%+ on Mocks 1 and 2.</span></a>
-    <a class="card" href="mocks/CCAF_Mock_Test_4.html"><b>Mock 4</b><br><span class="muted">After Mock 3. Agent loops, tool tracing, CI output, sampling.</span></a>
-    <a class="card" href="mocks/CCAF_Mock_Test_5.html"><b>Mock 5</b><br><span class="muted">After Mock 4. Sessions, MCP resources, skills, batch SLAs.</span></a>
-  </div>
-  <h3>Final check</h3>
-  <div class="grid">
-    <a class="card" href="mocks/CCAF_Final_Mock.html"><b>Final Mock</b><br><span class="muted">Exam mode only. Take it once, last.</span></a>
-  </div>
-  <div class="note">✅ <b>Ready to book the exam?</b> When you score <b>above 80% on every mock</b> (Mocks 1–5 and the Final Mock).</div>
-  <p class="muted">Scores are stored only in your browser. Nothing is uploaded.</p>
+      <div class="level"><span class="pill">Foundation</span><small>Check you understand the core ideas</small></div>
+      <div class="cards">
+        <a class="mock foundation" href="mocks/CCAF_Mock_Test_1.html" data-key="ccaf_last_m1"><div class="head"><span class="title">Mock 1</span></div><span class="desc">Start here. Covers the core ideas across all five domains.</span><div class="meta"><span>Practice + Exam</span><span>60 Q</span></div><span class="go">Start →</span></a>
+        <a class="mock foundation" href="mocks/CCAF_Mock_Test_2.html" data-key="ccaf_last_m2"><div class="head"><span class="title">Mock 2</span></div><span class="desc">Take it after reviewing every miss from Mock 1.</span><div class="meta"><span>Practice + Exam</span><span>60 Q</span></div><span class="go">Start →</span></a>
+      </div>
 
-  <h2>Study guides</h2>
-  <ul>
-    <li><a href="CCAF_Prerequisites.md">Prerequisites</a>: beginner basics (LLMs, APIs, tools, agents, hooks, MCP, RAG, Claude Code). Start here if you are new</li>
-    <li><a href="CCAF_1_Day_Prep_Guide.md">1-Day Prep Guide</a>: the main study path</li>
-    <li><a href="CCAF_Quick_Guide.md">Quick Guide</a>: full reference for all 5 domains</li>
-    <li><a href="demo/README.md">Runnable demo agent</a></li>
-  </ul>
-  <h2>Official Anthropic resources</h2>
-  <ul>
-    <li><a href="https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request">CCA-F exam page</a>: official Exam Guide (PDF), terms and exam policy</li>
-    <li><a href="https://claude.com/resources/articles/four-role-based-claude-certifications">Claude certifications overview</a></li>
-    <li><a href="https://docs.claude.com">Claude API docs</a> · <a href="https://code.claude.com/docs">Claude Code docs</a> · <a href="https://modelcontextprotocol.io/specification">MCP spec</a></li>
-  </ul>
-  <p class="muted">Tip: the guides read best on the GitHub repo page, where Markdown is rendered.</p>
-  <footer class="muted">Created and maintained by <a href="https://github.com/indhu-prakash">Indhu Prakash K V</a> · <a href="https://github.com/indhu-prakash/ccaf-prep">Source on GitHub</a> · Contributions welcome via pull request.</footer>
+      <div class="level"><span class="pill">Exam standard</span><small>Harder, closer to the real exam</small></div>
+      <div class="cards">
+        <a class="mock standard" href="mocks/CCAF_Mock_Test_3.html" data-key="ccaf_last_m3"><div class="head"><span class="title">Mock 3</span></div><span class="desc">After 80%+ on Mocks 1 and 2. All six scenarios, exam weighting.</span><div class="meta"><span>Practice + Exam</span><span>60 Q</span></div><span class="go">Start →</span></a>
+        <a class="mock standard" href="mocks/CCAF_Mock_Test_4.html" data-key="ccaf_last_m4"><div class="head"><span class="title">Mock 4</span></div><span class="desc">Agent loops, tool tracing, CI output, sampling and provenance.</span><div class="meta"><span>Practice + Exam</span><span>60 Q</span></div><span class="go">Start →</span></a>
+        <a class="mock standard" href="mocks/CCAF_Mock_Test_5.html" data-key="ccaf_last_m5"><div class="head"><span class="title">Mock 5</span></div><span class="desc">Sessions, MCP resources, skills, CI limits and batch SLAs.</span><div class="meta"><span>Practice + Exam</span><span>60 Q</span></div><span class="go">Start →</span></a>
+      </div>
+
+      <div class="level"><span class="pill">Final check</span><small>Take it once, last, with no notes</small></div>
+      <div class="cards">
+        <a class="mock final" href="mocks/CCAF_Final_Mock.html" data-key="ccaf_last_final"><div class="head"><span class="title">Final Mock</span></div><span class="desc">Your dress rehearsal for exam day.</span><div class="meta"><span>Exam mode only</span><span>60 Q</span><span>120 min</span></div><span class="go">Start →</span></a>
+      </div>
+
+      <div class="callout"><span class="ico">✅</span><div><b>Ready to book?</b> When you score <b>above 80% on every mock</b> (Mocks 1–5 and the Final Mock). Scores are stored only in your browser. Nothing is uploaded.</div></div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="wrap">
+      <p class="eyebrow">Study guides</p>
+      <h2>Learn it, then revise it</h2>
+      <p class="sub">The guides open on GitHub, where they're easiest to read.</p>
+      <div class="guides">
+        <a class="guide" href="https://github.com/indhu-prakash/ccaf-prep/blob/main/CCAF_Prerequisites.md"><span class="ico">🧱</span><b>Prerequisites</b><span>Beginner basics: LLMs, APIs, tools, agents, hooks, MCP, RAG, Claude Code.</span></a>
+        <a class="guide" href="https://github.com/indhu-prakash/ccaf-prep/blob/main/CCAF_Quick_Guide.md"><span class="ico">📘</span><b>Quick Guide</b><span>Full reference for all 5 domains: rules, traps and tie-breakers.</span></a>
+        <a class="guide" href="https://github.com/indhu-prakash/ccaf-prep/blob/main/CCAF_1_Day_Prep_Guide.md"><span class="ico">⏱️</span><b>1-Day Prep Guide</b><span>The one-day revision plan and night-before checklist.</span></a>
+        <a class="guide" href="https://github.com/indhu-prakash/ccaf-prep/tree/main/demo"><span class="ico">🤖</span><b>Runnable demo agent</b><span>See agent loops, hooks and tools in code. No API key needed.</span></a>
+      </div>
+
+      <p class="eyebrow" style="margin-top:40px">Official Anthropic resources</p>
+      <div class="links">
+        <a href="https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request">CCA-F exam page &amp; Exam Guide</a>
+        <a href="https://claude.com/resources/articles/four-role-based-claude-certifications">Claude certifications overview</a>
+        <a href="https://docs.claude.com">Claude API docs</a>
+        <a href="https://code.claude.com/docs">Claude Code docs</a>
+        <a href="https://modelcontextprotocol.io/specification">MCP spec</a>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer>
+  <div class="wrap">
+    <div>Created and maintained by <b><a href="https://github.com/indhu-prakash">Indhu Prakash K V</a></b><br><a href="https://github.com/indhu-prakash/ccaf-prep">Source on GitHub</a> · Found a mistake? <a href="https://github.com/indhu-prakash/ccaf-prep/issues">Open an issue</a> or a pull request.</div>
+    <div class="disclaimer"><b>Unofficial.</b> Not affiliated with or endorsed by Anthropic. Contains no real exam questions and no dumps. "Claude" and "Anthropic" are trademarks of Anthropic, PBC. Code: MIT · Content: CC BY 4.0.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var r=document.documentElement,b=document.getElementById("themeToggle");function paint(){var d=r.getAttribute("data-theme")==="dark";b.textContent=d?"☀ Light":"☾ Dark";b.setAttribute("aria-pressed",d)}b.addEventListener("click",function(){var n=r.getAttribute("data-theme")==="dark"?"light":"dark";r.setAttribute("data-theme",n);r.setAttribute("data-theme-set","1");try{localStorage.setItem("ccaf-theme",n)}catch(e){}paint()});paint();document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||!r.getAttribute("data-theme-set"))return;var h=a.getAttribute("href");if(/^[a-z]+:/i.test(h)||!/\.html(\?|#|$)/.test(h))return;try{var u=new URL(h,location.href);u.searchParams.set("theme",r.getAttribute("data-theme"));a.href=u.href}catch(x){}},true);
+  // Show the last saved score on each mock card (the mock pages save it in this browser).
+  document.querySelectorAll("a.mock[data-key]").forEach(function(a){
+    var v=null;try{v=JSON.parse(localStorage.getItem(a.dataset.key))}catch(e){}
+    if(!v||typeof v.pct!=="number")return;
+    var s=document.createElement("span");
+    s.className="score "+(v.pct>=80?"ok":v.pct>=65?"mid":"bad");
+    s.textContent="Last: "+v.pct+"%";
+    a.querySelector(".head").appendChild(s);
+    a.querySelector(".go").textContent="Retake →";
+  });
+})();
+</script>
 </body>
 </html>
