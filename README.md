@@ -1,6 +1,6 @@
 # CCA-F Prep Kit: Claude Certified Architect – Foundations
 
-A free, community study kit for the **Claude Certified Architect – Foundations (CCA-F)** exam.
+A free, community study kit for the **Claude Certified Architect – Foundations (CCA-F)** exam, created by **[Indhu Prakash K V](https://github.com/indhu-prakash)**.
 It has a beginner prerequisites guide, study guides, six timed 60-question mock exams (two foundation, four exam-standard) that run in your browser, and a small runnable demo agent.
 
 > **Unofficial.** This project is not affiliated with or endorsed by Anthropic.
@@ -45,7 +45,7 @@ Follow the files in this order:
 
 | Mock | Level | Modes | When to take it |
 |---|---|---|---|
-| [Mock 1](mocks/CCAF_Mock_Test.html) | Foundation | Practice + Exam | Start here. Checks that you understand the core ideas |
+| [Mock 1](mocks/CCAF_Mock_Test_1.html) | Foundation | Practice + Exam | Start here. Checks that you understand the core ideas |
 | [Mock 2](mocks/CCAF_Mock_Test_2.html) | Foundation | Practice + Exam | After reviewing your Mock 1 mistakes |
 | [Mock 3](mocks/CCAF_Mock_Test_3.html) | Exam standard | Practice + Exam | After 80%+ on Mocks 1 and 2 |
 | [Mock 4](mocks/CCAF_Mock_Test_4.html) | Exam standard | Practice + Exam | After Mock 3. Drills agent loops, tool tracing, CI structured output, sampling and provenance |

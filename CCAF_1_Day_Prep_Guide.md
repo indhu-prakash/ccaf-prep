@@ -1,7 +1,7 @@
 # CCA-F in 1 Day — Quick Preparation Guide
 
 > **Goal for today:** learn the ~70 ideas that answer almost every question, practise them on all 6 scenarios, take one full mock, fix mistakes, sleep.
-> Use with: `mocks/CCAF_Mock_Test.html` (Mock 1) and `mocks/CCAF_Mock_Test_2.html` (Mock 2): foundation level; `mocks/CCAF_Mock_Test_3.html`, `_4.html`, `_5.html` (Mocks 3–5): exam standard; `mocks/CCAF_Final_Mock.html` (Final Mock, exam mode only; 60 Q each). Ready when you score **80%+ on every mock**.
+> Use with: `mocks/CCAF_Mock_Test_1.html` (Mock 1) and `mocks/CCAF_Mock_Test_2.html` (Mock 2): foundation level; `mocks/CCAF_Mock_Test_3.html`, `_4.html`, `_5.html` (Mocks 3–5): exam standard; `mocks/CCAF_Final_Mock.html` (Final Mock, exam mode only; 60 Q each). Ready when you score **80%+ on every mock**.
 > **New to AI, agents or APIs?** Read `CCAF_Prerequisites.md` first (about 1.5–2 hours, the day before). It explains every concept this guide assumes.
 
 ---
