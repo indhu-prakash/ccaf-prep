@@ -1,0 +1,36 @@
+name: Question error
+description: A mock question has a wrong answer key, unclear wording or an outdated fact
+labels: ["question-error"]
+body:
+  - type: dropdown
+    id: mock
+    attributes:
+      label: Which mock?
+      options: ["Mock 1", "Mock 2", "Mock 3 (Final)"]
+    validations:
+      required: true
+  - type: input
+    id: number
+    attributes:
+      label: Question number
+      placeholder: "e.g. 23"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong, and what should the answer be?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (official docs link)
+      placeholder: "https://docs.claude.com/..."
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Confirmation
+      options:
+        - label: My report does not contain real exam questions or dump content.
+          required: true

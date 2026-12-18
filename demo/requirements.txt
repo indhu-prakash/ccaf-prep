@@ -1,0 +1,2 @@
+# Only needed for LIVE mode. Offline mode uses the Python standard library only.
+anthropic

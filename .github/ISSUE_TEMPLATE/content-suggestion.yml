@@ -1,0 +1,21 @@
+name: Guide correction or suggestion
+description: Fix or add something in the study guides, notes or demo
+labels: ["content"]
+body:
+  - type: input
+    id: file
+    attributes:
+      label: File and section
+      placeholder: "CCAF_Quick_Guide.md §5.2"
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (official docs link)

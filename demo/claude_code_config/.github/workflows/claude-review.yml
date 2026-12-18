@@ -1,0 +1,57 @@
+# EXAM LINK (D3 3.6): Claude Code in CI/CD.
+#  -p / --print            non-interactive: run once and exit (without it the job HANGS waiting for input)
+#  --output-format json    machine-readable result for the next pipeline step
+#  --json-schema           make the final result match a schema (structured findings)
+#  --max-turns             cap the agent loop so a confused run can't go on forever   (v1.2)
+#  --max-budget-usd        cap the spend of one run                                    (v1.2)
+#  --append-system-prompt  ADD team rules on top of Claude Code's default prompt       (v1.2)
+#  --system-prompt         would REPLACE the default prompt entirely (you lose built-in behaviour)
+#  --disallowedTools       restrict tools (--allowedTools only auto-approves; it doesn't restrict)
+#  REVIEW.md               repo file with review-only instructions (what to flag / skip)  (v1.2)
+#  The pipeline itself (not the prompt) decides pass/fail, so the outcome is guaranteed
+#  however the agent run ends.
+name: claude-pr-review
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+
+      - name: Review the diff
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          git diff origin/${{ github.base_ref }}...HEAD > pr.diff
+          claude -p "Review the changes in pr.diff. Follow REVIEW.md. Earlier findings on this PR are in prior_findings.json (may be missing) - don't repeat them." \
+            --output-format json \
+            --json-schema '{"type":"object","properties":{"findings":{"type":"array","items":{"type":"object","properties":{"file":{"type":"string"},"line":{"type":"integer"},"severity":{"type":"string","enum":["high","medium","low"]},"message":{"type":"string"}},"required":["file","line","severity","message"]}}},"required":["findings"]}' \
+            --max-turns 15 \
+            --max-budget-usd 2 \
+            --append-system-prompt "You are reviewing a pull request in CI. Be concise." \
+            --disallowedTools "Edit,Write" \
+            > review.json
+
+      - name: Fail on high-severity findings
+        run: |
+          python - <<'EOF'
+          import json, sys
+          out = json.load(open("review.json"))
+          result = out.get("structured_output") or json.loads(out.get("result", "{}"))
+          high = [f for f in result.get("findings", []) if f["severity"] == "high"]
+          for f in high:
+              print(f"::error file={f['file']},line={f['line']}::{f['message']}")
+          sys.exit(1 if high else 0)
+          EOF

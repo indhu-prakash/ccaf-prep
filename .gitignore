@@ -1,0 +1,27 @@
+# ---- Never publish: third-party / copyrighted exam material ----
+# Personal-only files, personal notes, and local environment files
+private/
+
+# ---- Personal AI-session files ----
+.handoff/
+/CLAUDE.md
+/AGENTS.md
+/CLAUDE.local.md
+
+# ---- Python (demo) ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Any exam-dump material, wherever it lands
+*dump*
+*Dump*
