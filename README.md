@@ -1,6 +1,6 @@
 # CCA-F Prep Kit: Claude Certified Architect – Foundations
 
-A free, community study kit for the **Claude Certified Architect – Foundations (CCA-F)** exam, created by **[Indhu Prakash K V](https://www.linkedin.com/in/indhu-prakash-k-v/)** ([LinkedIn](https://www.linkedin.com/in/indhu-prakash-k-v/) · [GitHub](https://github.com/indhu-prakash)).
+A free, community study kit for the **Claude Certified Architect – Foundations (CCA-F)** exam, created by **[Indhu Prakash K V (IP)](https://www.linkedin.com/in/indhu-prakash-k-v/)** ([LinkedIn](https://www.linkedin.com/in/indhu-prakash-k-v/) · [GitHub](https://github.com/indhu-prakash)).
 It has a beginner prerequisites guide, study guides, six timed 60-question mock exams (two foundation, four exam-standard) that run in your browser, and a small runnable demo agent.
 
 > **Unofficial.** This project is not affiliated with or endorsed by Anthropic.

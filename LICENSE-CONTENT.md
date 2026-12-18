@@ -6,7 +6,7 @@ questions, options and explanations inside the mock exams) is licensed under the
 
 You may share and adapt it for any purpose, including commercially, as long as you:
 
-- **give credit** to "Indhu Prakash K V and CCA-F Prep Kit contributors" with a link to this repository,
+- **give credit** to "Indhu Prakash K V (IP) and CCA-F Prep Kit contributors" with a link to this repository,
 - **link to the license**, and
 - **say if you made changes**.
 
