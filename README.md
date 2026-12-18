@@ -1,6 +1,6 @@
 # CCA-F Prep Kit: Claude Certified Architect – Foundations
 
-A free, community study kit for the **Claude Certified Architect – Foundations (CCA-F)** exam, created by **[Indhu Prakash K V](https://github.com/indhu-prakash)**.
+A free, community study kit for the **Claude Certified Architect – Foundations (CCA-F)** exam, created by **[Indhu Prakash K V](https://www.linkedin.com/in/indhu-prakash-k-v/)** ([LinkedIn](https://www.linkedin.com/in/indhu-prakash-k-v/) · [GitHub](https://github.com/indhu-prakash)).
 It has a beginner prerequisites guide, study guides, six timed 60-question mock exams (two foundation, four exam-standard) that run in your browser, and a small runnable demo agent.
 
 > **Unofficial.** This project is not affiliated with or endorsed by Anthropic.
@@ -25,7 +25,7 @@ Follow the files in this order:
 | **2. Quick Guide** | [CCAF_Quick_Guide.md](CCAF_Quick_Guide.md) | Learn all 5 exam domains in depth: the rules, memory stories, traps, tie-breakers and drills | 1–2 days |
 | **3. 1-Day Prep Guide** | [CCAF_1_Day_Prep_Guide.md](CCAF_1_Day_Prep_Guide.md) | Follow the one-day plan: must-know lists, scenario cards, trap table and night-before review | 1 day |
 | **4. Mock exams** | [mocks/](mocks/) | Mocks 1–2 (foundation) → Mocks 3–5 (exam standard) → Final Mock last. After each one, find the rule behind every wrong answer in the Quick Guide | 2 hours each |
-| **5. Book the exam** | [CCA-F exam page](https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request) | Book when you score **above 80% on every mock** | |
+| **5. Book the exam** | [CCA-F exam page](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) | Book when you score **above 80% on every mock** | |
 
 > 💡 Keep the **Quick Guide** open while you do steps 3 and 4. It's the reference for every rule the prep guide and mocks test.
 
@@ -64,20 +64,20 @@ Always treat these as the source of truth. If this kit disagrees with them, they
 
 | Resource | Link |
 |---|---|
-| **CCA-F exam page**: the official **Exam Guide (PDF)**, Certification Terms and Exam Policy | [anthropic.skilljar.com/claude-certified-architect-foundations-access-request](https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request) |
+| **CCA-F exam page**: the official **Exam Guide (PDF)**, Certification Terms and Exam Policy | [anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) |
 | Claude certifications overview | [claude.com/resources/articles/four-role-based-claude-certifications](https://claude.com/resources/articles/four-role-based-claude-certifications) |
 | Certifications FAQ (proctoring, badge) | [academy.claude.com/help/faq](https://academy.claude.com/help/faq) |
 | Claude Partner Network (exam access is through the partner network) | [anthropic.com/news/claude-partner-network](https://www.anthropic.com/news/claude-partner-network) |
 | Partner Network learning path | [anthropic.skilljar.com/page/claude-partner-network-learning-path](https://anthropic.skilljar.com/page/claude-partner-network-learning-path) |
 | Free course: Building with the Claude API | [anthropic.skilljar.com/claude-with-the-anthropic-api](https://anthropic.skilljar.com/claude-with-the-anthropic-api) |
-| Claude API docs | [docs.claude.com](https://docs.claude.com) |
+| Claude API docs | [platform.claude.com/docs](https://platform.claude.com/docs/en/home) |
 | Claude Code docs | [code.claude.com/docs](https://code.claude.com/docs) |
 | Model Context Protocol spec | [modelcontextprotocol.io/specification](https://modelcontextprotocol.io/specification) |
 
 ## How to study
 
 1. **New to AI, agents or APIs?** Read [CCAF_Prerequisites.md](CCAF_Prerequisites.md) first and answer its self-check questions.
-2. Download the **official Exam Guide (PDF)** from the [CCA-F exam page](https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request) and read the domain list.
+2. Download the **official Exam Guide (PDF)** from the [CCA-F exam page](https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification) and read the domain list.
 3. Read [CCAF_Quick_Guide.md](CCAF_Quick_Guide.md) top to bottom to learn every domain.
 4. Follow [CCAF_1_Day_Prep_Guide.md](CCAF_1_Day_Prep_Guide.md) for focused revision, keeping the Quick Guide open for detail.
 5. Take **Mock 1** and **Mock 2** (foundation). Note the principle behind every miss and re-read that guide section.

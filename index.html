@@ -51,10 +51,13 @@ h2{font-size:clamp(24px,3vw,30px);margin:0 0 8px;letter-spacing:-.015em}
 .sub{color:var(--muted);margin:0 0 24px;max-width:700px}
 /* steps */
 .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:s}
-.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow)}
+a.step{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:var(--shadow);text-decoration:none;color:inherit;transition:transform .15s,border-color .15s}
+a.step:hover{transform:translateY(-3px);border-color:var(--brand2)}
 .step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;font-weight:800;font-size:14px;color:#fff;background:linear-gradient(135deg,var(--primary),var(--brand2));margin-bottom:10px}
 .step b{display:block;margin-bottom:2px}
-.step span{font-size:13px;color:var(--muted)}
+.step span{font-size:13px;color:var(--muted);flex:1}
+.step em{font-style:normal;font-size:13px;font-weight:700;color:var(--brand2);margin-top:10px}
+.bonus{margin:16px 0 0;font-size:14px;color:var(--muted)}
 /* mock cards */
 .level{display:flex;align-items:center;gap:10px;margin:26px 0 12px;font-weight:700;flex-wrap:wrap}
 .level .pill{font-size:12px;padding:3px 10px;border-radius:999px;background:var(--chip);color:var(--brand)}
@@ -77,12 +80,6 @@ a.mock .go{font-size:14px;font-weight:700;color:var(--brand2);margin-top:4px}
 .callout{display:flex;gap:12px;align-items:flex-start;background:var(--note);border:1px solid var(--noteline);border-radius:14px;padding:14px 16px;margin:22px 0 0}
 .callout .ico{font-size:20px;line-height:1.3}
 /* guides */
-.guides{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
-a.guide{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:inherit;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
-a.guide:hover{transform:translateY(-2px);border-color:var(--brand2)}
-a.guide .ico{font-size:22px}
-a.guide b{display:block;margin:6px 0 2px;color:var(--ink)}
-a.guide span{font-size:13px;color:var(--muted)}
 .links{display:flex;flex-wrap:wrap;gap:10px}
 .links a{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--ink);font-size:14px}
 .links a:hover{border-color:var(--brand2)}
@@ -90,6 +87,10 @@ a.guide span{font-size:13px;color:var(--muted)}
 footer{margin-top:64px;border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 footer b{color:var(--ink)}
+.social{display:inline-flex;gap:8px;margin-top:10px}
+.social a{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-size:13px;font-weight:600}
+.social a:hover{border-color:var(--brand2)}
+.social svg{width:15px;height:15px;fill:currentColor}
 .disclaimer{font-size:13px;max-width:560px}
 @media (max-width:860px){.steps{grid-template-columns:1fr 1fr}.stats{grid-template-columns:1fr 1fr}.navlinks a.hide-sm{display:none}}
 @media (max-width:480px){.steps{grid-template-columns:1fr}.hero{padding-top:48px}}
@@ -104,7 +105,7 @@ footer b{color:var(--ink)}
     <div class="navlinks">
       <a class="hide-sm" href="#path">Study path</a>
       <a class="hide-sm" href="#mocks">Mock exams</a>
-      <a class="hide-sm" href="#guides">Guides</a>
+      <a class="hide-sm" href="#resources">Official links</a>
       <a href="https://github.com/indhu-prakash/ccaf-prep">GitHub</a>
       <button type="button" class="iconbtn" id="themeToggle" aria-label="Toggle dark mode"></button>
     </div>
@@ -120,7 +121,7 @@ footer b{color:var(--ink)}
     </div>
     <h1>Pass the <span class="grad">Claude Certified Architect</span><br>Foundations exam</h1>
     <p class="lead">Study guides, a one-day revision plan and six timed 60-question mock exams that run right in your browser. No sign-up, nothing uploaded.</p>
-    <p class="byline">Created by <a href="https://github.com/indhu-prakash">Indhu Prakash K V</a></p>
+    <p class="byline">Created by <a href="https://www.linkedin.com/in/indhu-prakash-k-v/">Indhu Prakash K V</a></p>
     <div class="cta">
       <a class="btn primary" href="mocks/CCAF_Mock_Test_1.html">Start with Mock 1 →</a>
       <a class="btn" href="#path">See the study path</a>
@@ -139,14 +140,15 @@ footer b{color:var(--ink)}
     <div class="wrap">
       <p class="eyebrow">Study path</p>
       <h2>Five steps from zero to exam-ready</h2>
-      <p class="sub">Follow them in order. Keep the Quick Guide open while you revise and take the mocks.</p>
+      <p class="sub">Follow them in order. Guides open on GitHub, where they're easiest to read. Keep the Quick Guide open while you revise and take the mocks.</p>
       <div class="steps">
-        <div class="step"><b>Prerequisites</b><span>LLMs, APIs, tools, agents, MCP. About 2 hours.</span></div>
-        <div class="step"><b>Quick Guide</b><span>All 5 domains in depth. 1–2 days.</span></div>
-        <div class="step"><b>1-Day Prep</b><span>Must-knows, traps and scenario cards.</span></div>
-        <div class="step"><b>Mock exams</b><span>Mocks 1–5, then the Final Mock.</span></div>
-        <div class="step"><b>Book the exam</b><span>When you score 80%+ on every mock.</span></div>
+        <a class="step" href="https://github.com/indhu-prakash/ccaf-prep/blob/main/CCAF_Prerequisites.md"><b>Prerequisites</b><span>LLMs, APIs, tools, agents, hooks, MCP, RAG. About 2 hours.</span><em>Read on GitHub →</em></a>
+        <a class="step" href="https://github.com/indhu-prakash/ccaf-prep/blob/main/CCAF_Quick_Guide.md"><b>Quick Guide</b><span>All 5 domains in depth: rules, traps, tie-breakers. 1–2 days.</span><em>Read on GitHub →</em></a>
+        <a class="step" href="https://github.com/indhu-prakash/ccaf-prep/blob/main/CCAF_1_Day_Prep_Guide.md"><b>1-Day Prep</b><span>Must-knows, scenario cards, trap table, night-before review.</span><em>Read on GitHub →</em></a>
+        <a class="step" href="#mocks"><b>Mock exams</b><span>Mocks 1–5, then the Final Mock.</span><em>Go to mocks ↓</em></a>
+        <a class="step" href="https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification"><b>Book the exam</b><span>When you score 80%+ on every mock.</span><em>Official exam page →</em></a>
       </div>
+      <p class="bonus">Bonus: see agent loops, hooks and tools in code with the <a href="https://github.com/indhu-prakash/ccaf-prep/tree/main/demo">runnable demo agent</a> (no API key needed).</p>
     </div>
   </section>
 
@@ -174,28 +176,22 @@ footer b{color:var(--ink)}
         <a class="mock final" href="mocks/CCAF_Final_Mock.html" data-key="ccaf_last_final"><div class="head"><span class="title">Final Mock</span></div><span class="desc">Your dress rehearsal for exam day.</span><div class="meta"><span>Exam mode only</span><span>60 Q</span><span>120 min</span></div><span class="go">Start →</span></a>
       </div>
 
-      <div class="callout"><span class="ico">✅</span><div><b>Ready to book?</b> When you score <b>above 80% on every mock</b> (Mocks 1–5 and the Final Mock). Scores are stored only in your browser. Nothing is uploaded.</div></div>
+      <div class="callout"><span class="ico">✅</span><div><b>Ready to <a href="https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification">book the exam</a>?</b> When you score <b>above 80% on every mock</b> (Mocks 1–5 and the Final Mock). Scores are stored only in your browser. Nothing is uploaded.</div></div>
     </div>
   </section>
 
-  <section id="guides">
+  <section id="resources">
     <div class="wrap">
-      <p class="eyebrow">Study guides</p>
-      <h2>Learn it, then revise it</h2>
-      <p class="sub">The guides open on GitHub, where they're easiest to read.</p>
-      <div class="guides">
-        <a class="guide" href="https://github.com/indhu-prakash/ccaf-prep/blob/main/CCAF_Prerequisites.md"><span class="ico">🧱</span><b>Prerequisites</b><span>Beginner basics: LLMs, APIs, tools, agents, hooks, MCP, RAG, Claude Code.</span></a>
-        <a class="guide" href="https://github.com/indhu-prakash/ccaf-prep/blob/main/CCAF_Quick_Guide.md"><span class="ico">📘</span><b>Quick Guide</b><span>Full reference for all 5 domains: rules, traps and tie-breakers.</span></a>
-        <a class="guide" href="https://github.com/indhu-prakash/ccaf-prep/blob/main/CCAF_1_Day_Prep_Guide.md"><span class="ico">⏱️</span><b>1-Day Prep Guide</b><span>The one-day revision plan and night-before checklist.</span></a>
-        <a class="guide" href="https://github.com/indhu-prakash/ccaf-prep/tree/main/demo"><span class="ico">🤖</span><b>Runnable demo agent</b><span>See agent loops, hooks and tools in code. No API key needed.</span></a>
-      </div>
-
-      <p class="eyebrow" style="margin-top:40px">Official Anthropic resources</p>
+      <p class="eyebrow">Official Anthropic resources</p>
+      <h2>Go to the source</h2>
+      <p class="sub">The exam page has the official Exam Guide, eligibility, price and booking. Always check it for the latest rules.</p>
       <div class="links">
-        <a href="https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request">CCA-F exam page &amp; Exam Guide</a>
+        <a href="https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification">CCA-F exam page &amp; booking</a>
+        <a href="https://anthropic-partners.skilljar.com/page/faq-certifications">Certification FAQ</a>
+        <a href="https://www.pearsonvue.com/us/en/anthropic.html">Schedule with Pearson VUE</a>
         <a href="https://claude.com/resources/articles/four-role-based-claude-certifications">Claude certifications overview</a>
-        <a href="https://docs.claude.com">Claude API docs</a>
-        <a href="https://code.claude.com/docs">Claude Code docs</a>
+        <a href="https://platform.claude.com/docs/en/home">Claude API docs</a>
+        <a href="https://code.claude.com/docs/en/overview">Claude Code docs</a>
         <a href="https://modelcontextprotocol.io/specification">MCP spec</a>
       </div>
     </div>
@@ -204,7 +200,7 @@ footer b{color:var(--ink)}
 
 <footer>
   <div class="wrap">
-    <div>Created and maintained by <b><a href="https://github.com/indhu-prakash">Indhu Prakash K V</a></b><br><a href="https://github.com/indhu-prakash/ccaf-prep">Source on GitHub</a> · Found a mistake? <a href="https://github.com/indhu-prakash/ccaf-prep/issues">Open an issue</a> or a pull request.</div>
+    <div>Created and maintained by <b>Indhu Prakash K V</b><br><a href="https://github.com/indhu-prakash/ccaf-prep">Source on GitHub</a> · Found a mistake? <a href="https://github.com/indhu-prakash/ccaf-prep/issues">Open an issue</a> or a pull request.<br><span class="social"><a href="https://www.linkedin.com/in/indhu-prakash-k-v/" aria-label="Indhu Prakash K V on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a><a href="https://github.com/indhu-prakash" aria-label="Indhu Prakash K V on GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.1 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg>GitHub</a></span></div>
     <div class="disclaimer"><b>Unofficial.</b> Not affiliated with or endorsed by Anthropic. Contains no real exam questions and no dumps. "Claude" and "Anthropic" are trademarks of Anthropic, PBC. Code: MIT · Content: CC BY 4.0.</div>
   </div>
 </footer>

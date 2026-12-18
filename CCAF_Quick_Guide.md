@@ -1215,7 +1215,7 @@ Fine-tuning/training · API authentication, billing, account management · deep 
 ## 14. Resource links
 
 **Official**
-- Exam registration & official guide (Partner Academy): https://clau.de/CCAF
+- Exam registration & official guide (Partner Academy): https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification
 - Anthropic Academy course catalog: https://anthropic.skilljar.com/
 - Building with the Claude API: https://anthropic.skilljar.com/claude-with-the-anthropic-api
 - Introduction to Model Context Protocol: https://anthropic.skilljar.com/introduction-to-model-context-protocol
@@ -1223,12 +1223,12 @@ Fine-tuning/training · API authentication, billing, account management · deep 
 - Partner Academy (partner staff): https://anthropic-partners.skilljar.com/
 
 **Docs** (if a page has moved, start from the docs home)
-- Claude docs home: https://docs.claude.com/
-- Tool use overview: https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview
-- Prompt engineering overview: https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview
-- Prompt caching: https://docs.claude.com/en/docs/build-with-claude/prompt-caching
-- Batch processing: https://docs.claude.com/en/docs/build-with-claude/batch-processing
-- Claude Code docs: https://docs.claude.com/en/docs/claude-code/overview
+- Claude docs home: https://platform.claude.com/docs/en/home
+- Tool use overview: https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview
+- Prompt engineering overview: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Prompt caching: https://platform.claude.com/docs/en/build-with-claude/prompt-caching
+- Batch processing: https://platform.claude.com/docs/en/build-with-claude/batch-processing
+- Claude Code docs: https://code.claude.com/docs/en/overview
 - Model Context Protocol: https://modelcontextprotocol.io/
 
 **Third-party study guides and practice** (useful but unofficial; double-check against the official guide)
